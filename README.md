@@ -1,2 +1,0 @@
-# Mohamed-portfolio
-Portfolio, projects
